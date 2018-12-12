@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/32362802/javafx-combobox-cells-disappear-when-clicked
